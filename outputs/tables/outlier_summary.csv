@@ -1,0 +1,9 @@
+Metric,Value
+Revenue Q1,3.9
+Revenue Q3,17.700000000000003
+IQR upper bound,38.400000000000006
+99th percentile,179.0
+Maximum line revenue,168469.6
+IQR outlier lines,41118.0
+IQR outlier line share,0.0786941343989711
+IQR outlier revenue share,0.5054625132721774

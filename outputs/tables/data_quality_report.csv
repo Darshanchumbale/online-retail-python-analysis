@@ -1,0 +1,10 @@
+Metric,Rows,PercentOfRaw,Treatment
+Raw transaction lines,541909,1.0,Source population
+Exact duplicate lines,5268,0.009721189350979592,Removed once
+Missing customer IDs,135080,0.249266943342886,Retained for sales trends; excluded from customer analysis
+Missing descriptions,1454,0.002683107311375157,Excluded from merchandise sales
+Cancellation lines,9251,0.017071131869003837,Measured separately; excluded from positive sales
+Nonpositive quantity lines,10587,0.01953649044396753,Excluded from positive sales
+Nonpositive price lines,2512,0.0046354646259796385,Excluded from positive sales
+Administrative/non-merchandise lines,2989,0.005515686212998861,Excluded from product and revenue analysis
+Valid merchandise sales lines,522504,0.9641914048299622,Primary analysis population

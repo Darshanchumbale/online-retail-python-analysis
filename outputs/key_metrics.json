@@ -1,0 +1,22 @@
+{
+  "raw_deduplicated_lines": 536641,
+  "valid_sales_lines": 522504,
+  "sales_date_start": "2010-12-01 08:26:00",
+  "sales_date_end": "2011-12-09 12:50:00",
+  "revenue_gbp": 10246820.870000001,
+  "orders": 19773,
+  "units": 5561280,
+  "known_customers": 4334,
+  "countries": 38,
+  "average_order_value_gbp": 518.2228731097962,
+  "median_order_value_gbp": 302.20000000000005,
+  "cancelled_invoices": 3836,
+  "cancellation_rate": 0.14810810810810812,
+  "estimated_cancellation_value_gbp": 893979.73,
+  "unknown_customer_revenue_share": 0.14732308187602783,
+  "uk_revenue_share": 0.8513904293517722,
+  "top_1_percent_customer_revenue_share": 0.32202818055453564,
+  "log_orders_revenue_correlation": 0.8080516511632353,
+  "iqr_outlier_line_share": 0.0786941343989711,
+  "iqr_outlier_revenue_share": 0.5054625132721774
+}
